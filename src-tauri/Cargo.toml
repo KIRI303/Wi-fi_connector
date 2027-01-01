@@ -1,7 +1,7 @@
 [package]
 name = "campusconnect"
 version = "0.1.0"
-description = "A desktop Wi-Fi authentication manager for your campus network"
+description = "A campus Wi-Fi authentication manager for Android"
 authors = ["CampusConnect contributors"]
 edition = "2021"
 

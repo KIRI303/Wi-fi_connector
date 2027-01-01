@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from "react";
 import { Eye, EyeOff, Wifi } from "lucide-react";
 import type { AuthenticationStatus, NetworkStatus } from "../types";
+import wifiLogo from "../assets/copulifi-wifi-transparent.png";
 
 interface DashboardProps {
   network: NetworkStatus | null;
@@ -65,9 +66,10 @@ export function Dashboard({
   const feedback = formError || error || message;
 
   return (
-    <section aria-label="CampusConnect dashboard" className="dashboard">
+    <section aria-label="copulifi dashboard" className="dashboard">
       <header className="brand">
-        <h1>CampusConnect</h1>
+        <img alt="" className="brand-logo" src={wifiLogo} />
+        <h1>copulifi</h1>
       </header>
 
       <section aria-live="polite" className="connection-status">
@@ -97,6 +99,9 @@ export function Dashboard({
           <span>Campus login</span>
           <span>{authenticationLabel}</span>
         </div>
+        <p className="portal-notice">
+          Sign-in is disabled in this test build. No login request is sent.
+        </p>
       </section>
 
       <form className="connect-form" onSubmit={(event) => void handleConnect(event)}>

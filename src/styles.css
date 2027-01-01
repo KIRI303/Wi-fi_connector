@@ -52,8 +52,17 @@ input:focus-visible {
 }
 
 .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   padding-bottom: 18px;
   border-bottom: 1px solid var(--border);
+}
+
+.brand-logo {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
 }
 
 .brand h1 {
@@ -130,6 +139,13 @@ input:focus-visible {
 
 .portal-status span:last-child {
   color: var(--text);
+}
+
+.portal-notice {
+  margin: 10px 0 0 17px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
 }
 
 .connect-form {
