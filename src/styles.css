@@ -1,0 +1,228 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, "Segoe UI", "Noto Sans", sans-serif;
+  color: #e5e7eb;
+  background: #111315;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --background: #111315;
+  --surface: #17191c;
+  --border: #34383d;
+  --text: #e5e7eb;
+  --muted: #9a9fa6;
+  --accent: #4385e8;
+}
+
+* {
+  box-sizing: border-box;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--background);
+}
+
+button,
+input {
+  color: inherit;
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.app-shell {
+  display: grid;
+  min-height: 100vh;
+  padding: 28px 20px;
+  place-items: center;
+}
+
+.dashboard {
+  width: min(100%, 400px);
+}
+
+.brand {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand h1 {
+  margin: 0;
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.connection-status {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.status-heading {
+  margin-bottom: 13px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.status-line {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+}
+
+.network-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.status-line strong {
+  margin-left: auto;
+  font-weight: 500;
+}
+
+.status-indicator {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  background: #7b8189;
+}
+
+.status-connected {
+  background: #62b47b;
+}
+
+.status-disconnected {
+  background: #d17272;
+}
+
+.status-unknown {
+  background: #c39b54;
+}
+
+.status-detail {
+  margin: 8px 0 0 17px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.portal-status {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 16px 0 0 17px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.portal-status span:last-child {
+  color: var(--text);
+}
+
+.connect-form {
+  display: grid;
+  gap: 9px;
+  padding-top: 22px;
+}
+
+.connect-form label {
+  margin-top: 5px;
+  color: #c7cbd1;
+  font-size: 12px;
+}
+
+.connect-form input {
+  width: 100%;
+  height: 42px;
+  padding: 0 11px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 13px;
+}
+
+.connect-form input::placeholder {
+  color: #72777e;
+}
+
+.connect-form input:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  padding-right: 42px;
+}
+
+.password-toggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: grid;
+  width: 40px;
+  height: 42px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  place-items: center;
+}
+
+.password-toggle:hover {
+  color: var(--text);
+}
+
+.feedback {
+  margin: 4px 0 0;
+  color: #c3c8ce;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.feedback-error {
+  color: #e28d8d;
+}
+
+.connect-button {
+  height: 42px;
+  margin-top: 8px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 550;
+}
+
+.connect-button:hover:not(:disabled) {
+  background: #3677d5;
+}
+
+.connect-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+@media (max-width: 420px) {
+  .app-shell {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+}
